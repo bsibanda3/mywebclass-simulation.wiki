@@ -12,7 +12,7 @@ The Fibonacci sequence (1, 2, 3, 5, 8, 13, etc.) is often used to assign story p
 
 The team assigns story points to each task during planning sessions, such as backlog refinement or sprint planning meetings. These estimates help the team to gauge its capacity, prioritize work, and track its progress over time. It's important to note that story points are a subjective measure and should be refined and adjusted based on the team's experience and the specific project requirements.
 
-#1. Responsive Design
+##1. Responsive Design
    - Implement fluid grid layout: **8-16 hours; 13 points**
    - Optimize images for different devices: **4-8 hours; 8 points**
    - Develop adaptive typography: **4-8 hours; 8 points**
