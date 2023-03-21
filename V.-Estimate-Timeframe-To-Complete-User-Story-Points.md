@@ -1,3 +1,17 @@
+# Story Points in Agile Web Development
+
+Story points are a unit of measure used in Agile web development to estimate the effort and complexity of a task or user story. They help teams to plan their workload, prioritize tasks, and predict the amount of work that can be completed in a given iteration, such as a sprint.
+
+Instead of estimating tasks in terms of time, story points focus on the relative effort required to complete a task compared to other tasks. This approach helps to account for uncertainties and variations in the team's skillset, productivity, and the complexity of the work.
+
+The Fibonacci sequence (1, 2, 3, 5, 8, 13, etc.) is often used to assign story points, as it reflects the increasing uncertainty associated with larger tasks. When estimating tasks, the team considers factors such as:
+
+- Complexity: How complicated is the task? Does it involve multiple components or technologies?
+- Effort: How much work is required to complete the task? Does it involve research, design, development, testing, or documentation?
+- Uncertainty: Are there any unknowns or potential obstacles that could make the task more difficult or time-consuming?
+
+The team assigns story points to each task during planning sessions, such as backlog refinement or sprint planning meetings. These estimates help the team to gauge its capacity, prioritize work, and track its progress over time. It's important to note that story points are a subjective measure and should be refined and adjusted based on the team's experience and the specific project requirements.
+
 1. Responsive Design
    - Implement fluid grid layout: **8-16 hours; 13 points**
    - Optimize images for different devices: **4-8 hours; 8 points**
