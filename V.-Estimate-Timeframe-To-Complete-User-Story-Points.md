@@ -36,6 +36,6 @@
 
 7. Web Analytics Integration
    - Integrate Google Analytics or similar tool: **4-8 hours; 8 points**
-   - Set up tracking goals and funnels: **4-8 hours;8 points**
+   - Set up tracking goals and funnels: **4-8 hours; 8 points**
    - Monitor website performance metrics: **Ongoing**
    - Generate reports for data-driven decision making: **Ongoing**
