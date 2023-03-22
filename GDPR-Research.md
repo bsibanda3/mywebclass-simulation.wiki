@@ -1,4 +1,4 @@
-# ** What is GDPR:
+What is GDPR:
 For websites, GDPR (General Data Protection Regulation) is a set of regulations created by the European Union (EU) to protect the privacy and personal data of EU citizens who interact with websites. Websites that collect and process personal data of EU citizens are required to comply with GDPR regulations. Personal data includes any information that can be used to directly or indirectly identify a person, such as name, email address, phone number, location data, IP address, and more.
 
 Under GDPR, websites are required to:
@@ -15,7 +15,7 @@ Report data breaches to the relevant authorities within 72 hours of becoming awa
 
 Failure to comply with GDPR regulations can result in significant fines and reputational damage for websites. Therefore, it is important for websites that collect and process personal data to implement GDPR compliance measures to protect the privacy and personal data of their users.
 
-## # ** How to be GDPR Compliant:
+How to be GDPR Compliant:
 Conduct a data audit: Identify and document all personal data that is collected, processed, and stored on the website. This includes data collected through contact forms, email subscriptions, comments, user accounts, and any other interactions with the website.
 
 Develop a GDPR-compliant privacy policy: Create a comprehensive privacy policy that outlines how personal data is collected, processed, and stored on the website. The policy should be written in clear and concise language that is easy for users to understand.
