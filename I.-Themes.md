@@ -22,3 +22,7 @@ Leverage analytics tools to monitor website performance, user behavior, and opti
 ### 8. Search Engine Optimization (SEO)
 Perform keyword research to find the most optimal keywords to ensure highest ranking for website on search engines.
 
+### 9. GDPR
+
+### 10. Google Analytics
+Measure user engagement on the website to determine which sections of the site are the most popular and which areas could use improvement.
