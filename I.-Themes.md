@@ -20,3 +20,5 @@ Optimize website performance and accessibility, making it easy for users to acce
 Leverage analytics tools to monitor website performance, user behavior, and optimize for an improved user experience and increased conversions.
 
 ### 8. Search Engine Optimization (SEO)
+Perform keyword research to find the most optimal keywords to ensure highest ranking for website on search engines.
+
