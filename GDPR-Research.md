@@ -33,3 +33,10 @@ Review third-party compliance: Ensure that any third-party tools or services use
 Designate a data protection officer (DPO): Appoint a DPO responsible for ensuring GDPR compliance. The DPO should have the necessary knowledge and experience to carry out this role effectively.
 
 Update and review GDPR compliance measures: Regularly review and update GDPR compliance measures to ensure they remain effective and up-to-date. This includes reviewing any changes to GDPR regulations and assessing the effectiveness of GDPR compliance measures.
+
+### Consequences of not being GDPR Compliant:
+If a website is not GDPR compliant and is found to be in violation of GDPR regulations, it may face significant fines and penalties. The maximum fine for non-compliance with GDPR is up to 4% of the company's global annual revenue or €20 million, whichever is greater. Additionally, non-compliance can also result in reputational damage and loss of trust from users.
+
+Under GDPR, data subjects (users) have the right to file complaints with their national data protection authority if they believe that their personal data is being processed in violation of GDPR regulations. National data protection authorities can investigate these complaints and, if necessary, impose fines and penalties on websites that are found to be in violation of GDPR regulations.
+
+In summary, failure to comply with GDPR regulations can have serious consequences for websites, including significant fines, reputational damage, and loss of trust from users. It is important for websites to implement GDPR compliance measures to protect the privacy and personal data of their users and avoid potential legal and financial penalties.
