@@ -14,7 +14,7 @@ mkdir my-playwright-project
 cd my-playwright-project
 ```css
 css
-Copy code
+
 
 ## 3. Initialize a new Node.js project
 
